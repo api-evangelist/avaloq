@@ -91,20 +91,26 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Avaloq Agentic Access](https://apis.io/agentic-access/avaloq/avaloq-agentic-access/)
 
-#### JSON Schema (21)
+#### JSON Schema (27)
 
 The data models the API reads and writes.
 
 - [Account](https://apis.io/schemas/avaloq/avaloq-account/)
+- [AccountList](https://apis.io/schemas/avaloq/avaloq-account-list/)
 - [AccountList](https://apis.io/schemas/avaloq/avaloq-accountlist/)
+- [CreateCustomerRequest](https://apis.io/schemas/avaloq/avaloq-create-customer-request/)
 - [CreateCustomerRequest](https://apis.io/schemas/avaloq/avaloq-createcustomerrequest/)
 - [Customer](https://apis.io/schemas/avaloq/avaloq-customer/)
+- [CustomerList](https://apis.io/schemas/avaloq/avaloq-customer-list/)
 - [CustomerList](https://apis.io/schemas/avaloq/avaloq-customerlist/)
 - [Error](https://apis.io/schemas/avaloq/avaloq-error/)
 - [Payment](https://apis.io/schemas/avaloq/avaloq-payment/)
+- [PaymentList](https://apis.io/schemas/avaloq/avaloq-payment-list/)
+- [PaymentRequest](https://apis.io/schemas/avaloq/avaloq-payment-request/)
 - [PaymentList](https://apis.io/schemas/avaloq/avaloq-paymentlist/)
 - [PaymentRequest](https://apis.io/schemas/avaloq/avaloq-paymentrequest/)
 - [Transaction](https://apis.io/schemas/avaloq/avaloq-transaction/)
+- [TransactionList](https://apis.io/schemas/avaloq/avaloq-transaction-list/)
 - [TransactionList](https://apis.io/schemas/avaloq/avaloq-transactionlist/)
 - [Account](https://apis.io/schemas/avaloq/banking-account/)
 - [AccountList](https://apis.io/schemas/avaloq/banking-account-list/)
@@ -114,8 +120,7 @@ The data models the API reads and writes.
 - [Transaction](https://apis.io/schemas/avaloq/banking-transaction/)
 - [TransactionList](https://apis.io/schemas/avaloq/banking-transaction-list/)
 - [Payment](https://apis.io/schemas/avaloq/payments-payment/)
-- [PaymentList](https://apis.io/schemas/avaloq/payments-payment-list/)
-- [PaymentRequest](https://apis.io/schemas/avaloq/payments-payment-request/)
+- …and 2 more published on APIs.io
 
 #### JSON Structure (11)
 
@@ -133,11 +138,12 @@ Data models expressed in JSON Structure.
 - [Payments Payment Request Structure](https://apis.io/json-structure/avaloq/payments-payment-request-structure/)
 - [Payments Payment Structure](https://apis.io/json-structure/avaloq/payments-payment-structure/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Avaloq Banking Context](https://apis.io/jsonld/avaloq/avaloq-banking-context/)
+- [Avaloq Context](https://apis.io/jsonld/avaloq/avaloq-context/)
 - [Avaloq Payments Context](https://apis.io/jsonld/avaloq/avaloq-payments-context/)
 
 #### Vocabulary (1)
@@ -175,11 +181,12 @@ Postman and Open Collection request collections.
 - [Avaloq Banking Accounts Payments API](https://apis.io/collections/avaloq/open-avaloq-payments-api/)
 - [Avaloq Banking Accounts Transactions API](https://apis.io/collections/avaloq/open-avaloq-transactions-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Avaloq — jsonschema rules](https://apis.io/rules/avaloq/avaloq-jsonschema-spectral-rules/)
+- [Avaloq API Rules](https://apis.io/rules/avaloq/avaloq-rules/)
 - [Avaloq API Rules](https://apis.io/rules/avaloq/avaloq-spectral-rules/)
 
 #### Security (2)
@@ -212,25 +219,27 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.avaloq.com/)
+- [Documentation](https://docs.avaloq.com/)
 - [Getting started](https://developer.avaloq.com/web/developer-portal/getting-started/developing)
 - [Support](https://www.avaloq.com/en/for-developers)
 - [Blog](https://www.avaloq.com/insights)
-- [GitHub](https://github.com/avaloq)
+- [Terms of service](https://www.avaloq.com/legal-notice)
+- [Privacy policy](https://www.avaloq.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 31.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 55.2 |
+| Contract quality | 62.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 39.3 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 30.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -240,7 +249,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -253,8 +262,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.4** — Banking & Open Finance
+**Regulatory alignment 8.7** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/avaloq/](https://apis.io/providers/avaloq/).
 
